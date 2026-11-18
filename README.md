@@ -21,6 +21,11 @@ Each island from inside, then one of its activities, on that island's own art.
 13. ![](carousel-islands/13-games-sea.jpg)
 14. ![](carousel-islands/14-workshop.jpg)
 15. ![](carousel-islands/15-workshop-story.jpg)
+16. ![](carousel-islands/16-room.jpg)
+17. ![](carousel-islands/17-badges.jpg)
+18. ![](carousel-islands/18-points.jpg)
+19. ![](carousel-islands/19-streak.jpg)
+20. ![](carousel-islands/20-leaders.jpg)
 
 ## First carousel
 
