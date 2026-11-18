@@ -1,14 +1,27 @@
-# Ajyal — Instagram carousel
+# Ajyal — Instagram post
 
-Order (4:5, 1080×1350):
+The walkthrough video with sound (4:5, 3:48): [02-video.mp4](02-video.mp4)
 
-1. ![](01-landing.jpg)
-2. [02-video.mp4](02-video.mp4) — the walkthrough with sound (3:48)
-3. ![](03-map.jpg)
-4. ![](04-forest.jpg)
-5. ![](05-search.jpg)
-6. ![](06-letter.jpg)
-7. ![](07-magic.jpg)
-8. ![](08-color.jpg)
-9. ![](09-game.jpg)
-10. ![](10-story.jpg)
+## Carousel (4:5, 1080×1350)
+
+Each island from inside, then one of its activities, on that island's own art.
+
+1. ![](carousel-islands/01-map.jpg)
+2. ![](carousel-islands/02-map-close.jpg)
+3. ![](carousel-islands/03-landing.jpg)
+4. ![](carousel-islands/04-forest.jpg)
+5. ![](carousel-islands/05-forest-book.jpg)
+6. ![](carousel-islands/06-letters.jpg)
+7. ![](carousel-islands/07-letters-lesson.jpg)
+8. ![](carousel-islands/08-values.jpg)
+9. ![](carousel-islands/09-values-journey.jpg)
+10. ![](carousel-islands/10-colors.jpg)
+11. ![](carousel-islands/11-colors-cat.jpg)
+12. ![](carousel-islands/12-games.jpg)
+13. ![](carousel-islands/13-games-sea.jpg)
+14. ![](carousel-islands/14-workshop.jpg)
+15. ![](carousel-islands/15-workshop-story.jpg)
+
+## First carousel
+
+The earlier set, on one background, is in the root folder: 01-landing.jpg, 03-map.jpg and 04-forest.jpg to 10-story.jpg.
