@@ -7,7 +7,7 @@ The walkthrough video with sound (4:5, 3:48): [02-video.mp4](02-video.mp4)
 Each island from inside, then one of its activities, on that island's own art.
 
 1. ![](carousel-islands/01-map.jpg)
-2. ![](carousel-islands/02-map-close.jpg)
+2. ![](carousel-islands/02-sections.jpg)
 3. ![](carousel-islands/03-landing.jpg)
 4. ![](carousel-islands/04-forest.jpg)
 5. ![](carousel-islands/05-forest-book.jpg)
