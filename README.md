@@ -4,6 +4,14 @@ The walkthrough video with sound (4:5, 2:35): [02-video.mp4](02-video.mp4)
 
 The short reel, the best moment of each island (4:5, 52 s): [03-reel.mp4](03-reel.mp4)
 
+## With zoom
+
+«دخول» opens the map straight away, the hand tours all the islands first, and the camera moves in smoothly on what is being done.
+
+- The walkthrough (4:5, 2:39): [04-video-zoom.mp4](04-video-zoom.mp4)
+- The vertical reel (9:16, 1080×1920, 59 s): [05-reel-9x16.mp4](05-reel-9x16.mp4)
+- The whole walkthrough, vertical (9:16, 2:39): [06-video-9x16.mp4](06-video-9x16.mp4)
+
 ## Carousel (4:5, 1080×1350)
 
 Each island from inside, then one of its activities, on that island's own art.
