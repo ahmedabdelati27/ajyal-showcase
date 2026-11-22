@@ -1,6 +1,6 @@
 # Ajyal — Instagram post
 
-The walkthrough video with sound (4:5, 2:29): [02-video.mp4](02-video.mp4)
+The walkthrough video with sound (4:5, 2:35): [02-video.mp4](02-video.mp4)
 
 The short reel, the best moment of each island (4:5, 52 s): [03-reel.mp4](03-reel.mp4)
 
